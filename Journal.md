@@ -14,3 +14,14 @@ i decided to get usb c because its alot nicer looking.
 # What i will do next: 
 finish the pcb!
 
+# Developer log two
+
+# What i did:
+
+i finished the pcb, logo and pcb art!
+<img width="280" height="264" alt="image" src="https://github.com/user-attachments/assets/d1a2bc56-351f-4f4a-a43d-9df5aa82d63e" />
+i really like it, and i think with the keycaps its gonna look alot better and look alot more like a unique relative of a piano!
+i used two layer and easyeda pro to make it!
+
+# What i will do next: 
+finish the case
