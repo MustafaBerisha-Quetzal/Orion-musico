@@ -26,3 +26,8 @@ play or record songs or use it as a soundboard if you assign it youself in firmw
 # Schematic
 
 <img width="416" height="269" alt="image" src="https://github.com/user-attachments/assets/b8dd7023-d293-4e47-86fb-f3ea9cd5e1df" />
+
+
+# PCB
+
+<img width="282" height="265" alt="image" src="https://github.com/user-attachments/assets/7d14ad9f-d322-4dc9-bb88-260558c47f4e" />
