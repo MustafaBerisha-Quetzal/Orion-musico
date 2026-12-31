@@ -1,0 +1,18 @@
+Designator,Footprint,Quantity,Value,LCSC Part #,LCSC link
+U1,LQFP-64,1,STM32F103RET6,C8322,https://www.lcsc.com/product-detail/C8322.html
+U3,MSOP-8,1,PAM8302AASCR,C113367,https://www.lcsc.com/product-detail/C113367.html
+U13,SOT-223,1,AMS1117-3.3,C6186,https://www.lcsc.com/product-detail/C6186.html
+SPK2,23mm speaker,1,GSPK2307P-8R1W 8ohm 1W,C530531,https://www.lcsc.com/product-detail/C530531.html
+U11,SMD R/A,1,TYPE-C16PIN USB-C 16P,C393939,https://www.lcsc.com/product-detail/C393939.html
+X1,SMD3225-4P,1,25MHz 12pF crystal,C9006,https://www.lcsc.com/product-detail/C9006.html
+"SW1,SW2,SW3,SW4,SW5,SW6,SW7,SW8",Through hole,8,MX1A-11NW,C3316924,https://www.lcsc.com/product-detail/C3316924.html
+"U2,U4,U5,U6,U7,U8,U9,U10",SOD-523,8,1N4148WT,C414017,https://www.lcsc.com/product-detail/C414017.html
+"C3,C4,U14,U15,U16,U17,U18,U19,U21",0603,9,100nF,C14663,https://www.lcsc.com/product-detail/C14663.html
+"C2,C5,C6",0805,3,10uF,C15850,https://www.lcsc.com/product-detail/C15850.html
+C1,0603,1,1uF,C559769,https://www.lcsc.com/product-detail/C559769.html
+"C7,C8",0603,2,15pF,C107037,https://www.lcsc.com/product-detail/C107037.html
+"R1,R2",0603,2,5.1k,C23186,https://www.lcsc.com/product-detail/C23186.html
+R3,0603,1,10k,C25804,https://www.lcsc.com/product-detail/C25804.html
+PCB,,1,PCB fabrication,USD 8.10,
+Shipping,,1,Shipping,USD 20.00,
+Total,,,,USD 38.40,
