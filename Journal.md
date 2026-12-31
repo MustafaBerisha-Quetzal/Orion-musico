@@ -25,3 +25,20 @@ i used two layer and easyeda pro to make it!
 
 # What i will do next: 
 finish the case
+
+# Developer log three
+
+# I finished the case:
+
+this is kind of a late update, i finished it a couple days ago!
+i really like how it looks, it has an small handle, edges, and pad to make so your hand is more comfortable
+as the color palette i used teal for the main body, mint white for the top part and royal hold accents.
+<img width="376" height="173" alt="image" src="https://github.com/user-attachments/assets/be5c651d-ad10-4194-a007-cd28c2206218" />
+<img width="484" height="319" alt="image" src="https://github.com/user-attachments/assets/fba084cb-bb17-483e-889a-578a30efbc57" />
+<img width="455" height="261" alt="image" src="https://github.com/user-attachments/assets/e230a236-d5ad-4147-b829-443fc86fd74f" />
+<img width="326" height="265" alt="image" src="https://github.com/user-attachments/assets/9021046a-2e8d-4d0b-b9e5-4f1014f8e50a" />
+
+
+# note:
+
+this is the last devlog
